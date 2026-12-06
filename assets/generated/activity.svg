@@ -28,18 +28,18 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <text x="48" y="38" font-size="11" font-weight="600" letter-spacing="1.6" fill="#201E1D">CONTRIBUTIONS — LAST 12 MONTHS</text>
 <text x="1152" y="38" font-size="11" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#605D5D">27 ACTIVE DAYS · BEST STREAK 4 DAYS</text>
 <rect x="48" y="52" width="1104" height="2" fill="#201E1D" class="draw"/>
-<text x="116" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">DEC</text>
-<text x="196" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JAN</text>
-<text x="276" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">FEB</text>
-<text x="356" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">MAR</text>
-<text x="456" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">APR</text>
-<text x="536" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">MAY</text>
-<text x="636" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JUN</text>
-<text x="716" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JUL</text>
-<text x="796" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">AUG</text>
-<text x="896" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">SEP</text>
-<text x="976" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">OCT</text>
-<text x="1056" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">NOV</text>
+<text x="96" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">DEC</text>
+<text x="176" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JAN</text>
+<text x="256" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">FEB</text>
+<text x="336" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">MAR</text>
+<text x="436" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">APR</text>
+<text x="516" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">MAY</text>
+<text x="616" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JUN</text>
+<text x="696" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">JUL</text>
+<text x="776" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">AUG</text>
+<text x="876" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">SEP</text>
+<text x="956" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">OCT</text>
+<text x="1036" y="80" font-size="11" font-weight="600" letter-spacing="1.6" fill="#605D5D">NOV</text>
 <text x="86" y="124" font-size="10" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#605D5D">MON</text>
 <text x="86" y="164" font-size="10" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#605D5D">WED</text>
 <text x="86" y="204" font-size="10" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#605D5D">FRI</text>
@@ -107,8 +107,8 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="216" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:98ms">
-<rect x="236" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="236" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="236" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="236" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="236" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="236" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="236" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -116,27 +116,27 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="236" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:112ms">
-<rect x="256" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
-<rect x="256" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="256" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="256" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="256" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="256" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="256" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="256" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="256" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="256" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:126ms">
 <rect x="276" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="276" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="276" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="276" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="276" y="132" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="276" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="276" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="276" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="276" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="276" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:140ms">
 <rect x="296" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="296" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
-<rect x="296" y="132" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="296" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="296" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="296" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="296" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="296" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -162,7 +162,7 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 </g>
 <g class="fade" style="animation-delay:182ms">
 <rect x="356" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="356" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="356" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="356" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="356" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="356" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -171,7 +171,7 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 </g>
 <g class="fade" style="animation-delay:196ms">
 <rect x="376" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="376" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="376" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="376" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="376" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="376" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -256,7 +256,7 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="556" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="556" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="556" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="556" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="556" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="556" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:336ms">
@@ -265,7 +265,7 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="576" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="576" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="576" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="576" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="576" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="576" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:350ms">
@@ -280,8 +280,8 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <g class="fade" style="animation-delay:364ms">
 <rect x="616" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="616" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="616" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="616" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="616" y="132" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="616" y="152" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="616" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="616" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="616" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -289,8 +289,8 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <g class="fade" style="animation-delay:378ms">
 <rect x="636" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="636" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="636" y="132" width="16" height="16" fill="#201E1D" opacity=".25"/>
-<rect x="636" y="152" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="636" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="636" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="636" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="636" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="636" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -341,35 +341,35 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="736" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:462ms">
-<rect x="756" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="756" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="756" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="756" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="756" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="756" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="756" y="132" width="16" height="16" fill="#201E1D" opacity=".5"/>
+<rect x="756" y="152" width="16" height="16" fill="#201E1D" opacity=".5"/>
+<rect x="756" y="172" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="756" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="756" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:476ms">
 <rect x="776" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="776" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="776" y="132" width="16" height="16" fill="#201E1D" opacity=".5"/>
-<rect x="776" y="152" width="16" height="16" fill="#201E1D" opacity=".5"/>
-<rect x="776" y="172" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="776" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="776" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="776" y="172" width="16" height="16" fill="#201E1D" opacity=".78"/>
 <rect x="776" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="776" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:490ms">
-<rect x="796" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
-<rect x="796" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="796" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="796" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="796" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="796" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="796" y="172" width="16" height="16" fill="#201E1D" opacity=".78"/>
+<rect x="796" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="796" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="796" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:504ms">
 <rect x="816" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="816" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="816" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="816" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="816" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="816" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -377,22 +377,22 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="816" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:518ms">
-<rect x="836" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="836" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="836" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="836" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="836" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="836" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="836" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="836" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="836" y="212" width="16" height="16" fill="#201E1D" opacity=".25"/>
 </g>
 <g class="fade" style="animation-delay:532ms">
-<rect x="856" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="856" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="856" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="856" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="856" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="856" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="856" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="856" y="212" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="856" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:546ms">
 <rect x="876" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -408,8 +408,8 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="896" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="896" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="896" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="896" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="896" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="896" y="172" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="896" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="896" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:574ms">
@@ -417,8 +417,8 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="916" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="916" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="916" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="916" y="172" width="16" height="16" fill="#201E1D" opacity=".25"/>
-<rect x="916" y="192" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="916" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="916" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="916" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:588ms">
@@ -449,26 +449,26 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="976" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:630ms">
-<rect x="996" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="996" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="996" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="996" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="996" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="996" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="996" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="996" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="996" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="996" y="192" width="16" height="16" fill="#201E1D" opacity=".5"/>
+<rect x="996" y="212" width="16" height="16" fill="#EC3013" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:644ms">
-<rect x="1016" y="92" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="1016" y="92" width="16" height="16" fill="#201E1D" opacity=".78"/>
 <rect x="1016" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
 <rect x="1016" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1016" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1016" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1016" y="192" width="16" height="16" fill="#201E1D" opacity=".5"/>
-<rect x="1016" y="212" width="16" height="16" fill="#EC3013" opacity="1"/>
+<rect x="1016" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
+<rect x="1016" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:658ms">
-<rect x="1036" y="92" width="16" height="16" fill="#201E1D" opacity=".78"/>
-<rect x="1036" y="112" width="16" height="16" fill="#201E1D" opacity=".25"/>
+<rect x="1036" y="92" width="16" height="16" fill="#201E1D" opacity=".5"/>
+<rect x="1036" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1036" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1036" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1036" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -476,7 +476,7 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 <rect x="1036" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <g class="fade" style="animation-delay:672ms">
-<rect x="1056" y="92" width="16" height="16" fill="#201E1D" opacity=".5"/>
+<rect x="1056" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1056" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1056" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 <rect x="1056" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
@@ -513,12 +513,6 @@ text { font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif; font-fea
 </g>
 <g class="fade" style="animation-delay:728ms">
 <rect x="1136" y="92" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="112" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="132" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="152" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="172" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="192" width="16" height="16" fill="#EAE9E9" opacity="1"/>
-<rect x="1136" y="212" width="16" height="16" fill="#EAE9E9" opacity="1"/>
 </g>
 <rect x="48" y="246" width="1104" height="1" fill="#D6D4D4"/>
 <text x="993" y="272" font-size="11" font-weight="600" text-anchor="end" letter-spacing="1.6" fill="#605D5D">LESS</text>
